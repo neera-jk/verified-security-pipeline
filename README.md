@@ -34,10 +34,10 @@ is triggered by one file but needs both, so it looks up its partner by name.
 | `.github/workflows/` | The SAST gate on pull requests, and the image publish on merge |
 | `infra/` | Terraform for the whole account: VPC, EC2, Lambda, S3 triggers, SNS, alarms, honeypot |
 | `scripts/` | `run-scan.sh` for the hourly run, and the dashboard renderer |
-| `test-target/` | A deliberately vulnerable Node app, the thing being scanned |
-| `pentest/` | The penetration test that attacks the running target |
-| `sast/` | The static scanner and its rules |
+| `tools/sast/` | The static scanner and its rules |
+| `tools/pentest/` | The penetration test that attacks the running target |
 | `lambda/` | The correlation function |
+| `docker-compose.yml` | The three containers and their memory limits |
 
 ## Infrastructure
 
