@@ -81,3 +81,5 @@ environment restarts.
 | Neeraj Kumar | CI gate, image publish, scan runner, alerts |
 | Soumya Iyer | Containers, penetration test, correlation Lambda, dashboard |
 | Tejas Shivaprasad | AWS infrastructure, Terraform, networking, honeypot |
+
+Built for CS 6620, Fall 2026.
